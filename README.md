@@ -1,20 +1,21 @@
 # Quick-Start.md
 # Quick Start
-This project provides a simple workflow for [describe your project briefly].
-Follow these steps to run it successfully for the first time.
+This project uses Doubao to help students write and revise technical documentation.
+Follow these steps to get your first successful output.
 ## Prerequisites
 Make sure you have prepared the following before starting:
-- Required software: [software name and version]
-- Basic materials: [files / resources you need]
+- Access to Doubao web or app
+- A draft text of your technical document
+- Clear requirements for your writing task
 ## Steps
-1. Clone or download this repository to your local computer.
-2. Open the folder in your terminal or editor.
-3. Run the main command: [your command / operation]
-4. Check the output file or preview the result.
+1. Open Doubao and describe your documentation task clearly.
+2. Paste your draft text into the chat box.
+3. Send your requirements: tone, word limit, style rules.
+4. Review the returned result and adjust it if needed.
 ## Verify success
-You are successful if you can see: [expected result].
+You are successful if you get a revised, readable technical draft that matches your rules.
 ## Common issue
-- Issue: Cannot find the file
-  Solution: Check that you are in the correct folder path.
-- Issue: The command does not run
-  Solution: Confirm your software version meets the requirement.
+- Issue: The output is too long or informal
+  Solution: Restate your style and length requirements in the prompt.
+- Issue: The result does not match technical writing standards
+  Solution: Add specific technical writing rules to your instruction.
